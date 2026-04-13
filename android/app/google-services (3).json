@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "168536291901",
+    "project_id": "fit-trackapp",
+    "storage_bucket": "fit-trackapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:168536291901:android:115c1eb789b9ee8c49c854",
+        "android_client_info": {
+          "package_name": "com.shahd.fit_track_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiLHq4k0mvuo6I4llIqVTUttuKCfiYZD8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
